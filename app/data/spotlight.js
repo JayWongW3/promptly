@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-11-28T15:26:30.889Z",
+  "generated_at": "2026-11-29T15:28:24.482Z",
   "today": {
-    "date": "2026-11-28",
-    "name": "cursor-pro-trial-reset",
-    "full_name": "RenjunLefevre/cursor-pro-trial-reset",
-    "owner": "RenjunLefevre",
-    "url": "https://github.com/RenjunLefevre/cursor-pro-trial-reset",
-    "homepage": "",
-    "stars": 202,
-    "language": "Go",
-    "created_at": "2026-11-28T02:46:41Z",
+    "date": "2026-11-29",
+    "name": "oathburn",
+    "full_name": "Oathbreaker-AI/oathburn",
+    "owner": "Oathbreaker-AI",
+    "url": "https://github.com/Oathbreaker-AI/oathburn",
+    "homepage": "https://oathbreaker.ai",
+    "stars": 67,
+    "language": "Python",
+    "created_at": "2026-11-28T22:02:02Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Cursor Pro Trial Reset — Cursor Pro Trial Reset & Machine ID.",
+    "summary": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "RerakuKovi80/windsurf-reset",
-      "url": "https://github.com/RerakuKovi80/windsurf-reset",
-      "stars": 202,
-      "description": "Windsurf Reset — Windsurf Pro Trial Reset"
+      "full_name": "shifulegend/claude-ready",
+      "url": "https://github.com/shifulegend/claude-ready",
+      "stars": 77,
+      "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks."
     },
     {
-      "full_name": "volkanschulz24/claude-code-cli-windows-native-installer",
-      "url": "https://github.com/volkanschulz24/claude-code-cli-windows-native-installer",
-      "stars": 214,
-      "description": "Claude Code CLI Windows Native Installer — Claude Code CLI Windows Native Pro Trial Reset & Machine ID"
+      "full_name": "SashaMIT/24-7-ai-orchestrator",
+      "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+      "stars": 67,
+      "description": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, te…"
     },
     {
-      "full_name": "thu5617/trae-ai-ide-pro-patcher-installer",
-      "url": "https://github.com/thu5617/trae-ai-ide-pro-patcher-installer",
-      "stars": 218,
-      "description": "Trae AI IDE — Trae  IDE Pro Trial Reset & Machine ID"
+      "full_name": "fierceauditorgrasp/claude-account-switcher",
+      "url": "https://github.com/fierceauditorgrasp/claude-account-switcher",
+      "stars": 50,
+      "description": "Claude account switcher for Windows: keep several Claude Desktop accounts, each in its own profile, without logging out. Portable, signed,…"
     },
     {
-      "full_name": "lawrencec8996/claude-code-desktop-suite",
-      "url": "https://github.com/lawrencec8996/claude-code-desktop-suite",
-      "stars": 195,
-      "description": "Claude Code — Claude Code Pro Trial Reset & Machine ID"
+      "full_name": "abdullahhsamir/kllm",
+      "url": "https://github.com/abdullahhsamir/kllm",
+      "stars": 50,
+      "description": "Run any GGUF model on Kaggle's free T4 GPUs and get an OpenAI-compatible URL"
     }
   ],
   "history": [
+    {
+      "date": "2026-11-29",
+      "name": "oathburn",
+      "full_name": "Oathbreaker-AI/oathburn",
+      "owner": "Oathbreaker-AI",
+      "url": "https://github.com/Oathbreaker-AI/oathburn",
+      "homepage": "https://oathbreaker.ai",
+      "stars": 67,
+      "language": "Python",
+      "created_at": "2026-11-28T22:02:02Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-11-28",
       "name": "cursor-pro-trial-reset",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-16T07:10:32Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "万能注册机模板 | Universal Auto-Registration Template.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Capri-AI",
-      "full_name": "Outpostkrewhirl86/Capri-AI",
-      "owner": "Outpostkrewhirl86",
-      "url": "https://github.com/Outpostkrewhirl86/Capri-AI",
-      "homepage": "",
-      "stars": 345,
-      "language": "",
-      "created_at": "2026-11-14T21:34:40Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Capri: a local-first desktop AI agent with a cyberpunk HUD. Your personal Jarvis for Windows. Controls files, apps, terminal and browser, powered by Claude Code, Codex, Antigravity or any backend. Inspired by Cyberpunk: Edgerunners.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
