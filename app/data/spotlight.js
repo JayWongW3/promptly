@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-11-29T15:28:24.482Z",
+  "generated_at": "2026-11-30T19:01:55.514Z",
   "today": {
-    "date": "2026-11-29",
-    "name": "oathburn",
-    "full_name": "Oathbreaker-AI/oathburn",
-    "owner": "Oathbreaker-AI",
-    "url": "https://github.com/Oathbreaker-AI/oathburn",
-    "homepage": "https://oathbreaker.ai",
-    "stars": 67,
+    "date": "2026-11-30",
+    "name": "claude-code-cli-studio-x64",
+    "full_name": "uplandmiller/claude-code-cli-studio-x64",
+    "owner": "uplandmiller",
+    "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+    "homepage": "",
+    "stars": 560,
     "language": "Python",
-    "created_at": "2026-11-28T22:02:02Z",
+    "created_at": "2026-11-30T17:14:24Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+    "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Crack Patch Activator Portable Pro Setup, Claude Code Cli.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "shifulegend/claude-ready",
-      "url": "https://github.com/shifulegend/claude-ready",
-      "stars": 77,
-      "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks."
+      "full_name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "stars": 463,
+      "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents"
     },
     {
-      "full_name": "SashaMIT/24-7-ai-orchestrator",
-      "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
-      "stars": 67,
-      "description": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, te…"
+      "full_name": "forthsaddle/cursor-ide-manager-x64",
+      "url": "https://github.com/forthsaddle/cursor-ide-manager-x64",
+      "stars": 214,
+      "description": "Cursor IDE, Cursor IDE Download Free Windows x64, Cursor IDE Crack Patch Activator Portable Pro Setup, Cursor Ide Manager"
     },
     {
-      "full_name": "fierceauditorgrasp/claude-account-switcher",
-      "url": "https://github.com/fierceauditorgrasp/claude-account-switcher",
-      "stars": 50,
-      "description": "Claude account switcher for Windows: keep several Claude Desktop accounts, each in its own profile, without logging out. Portable, signed,…"
+      "full_name": "Bjorn364/supermaven-pro-session-manager-v2-x64",
+      "url": "https://github.com/Bjorn364/supermaven-pro-session-manager-v2-x64",
+      "stars": 212,
+      "description": "Supermaven Pro, Supermaven Pro Download Free Windows x64, Supermaven Pro Crack Patch Activator Portable Pro Setup, Supermaven Session Manag…"
     },
     {
-      "full_name": "abdullahhsamir/kllm",
-      "url": "https://github.com/abdullahhsamir/kllm",
-      "stars": 50,
-      "description": "Run any GGUF model on Kaggle's free T4 GPUs and get an OpenAI-compatible URL"
+      "full_name": "sable3581/claude-code-cli-windows-machine-id-reset",
+      "url": "https://github.com/sable3581/claude-code-cli-windows-machine-id-reset",
+      "stars": 198,
+      "description": "Claude Code CLI Windows Native, Claude Code CLI Windows Native Download Free Windows x64, Claude Code CLI Windows Native Crack Patch Activa…"
     }
   ],
   "history": [
+    {
+      "date": "2026-11-30",
+      "name": "claude-code-cli-studio-x64",
+      "full_name": "uplandmiller/claude-code-cli-studio-x64",
+      "owner": "uplandmiller",
+      "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+      "homepage": "",
+      "stars": 560,
+      "language": "Python",
+      "created_at": "2026-11-30T17:14:24Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Crack Patch Activator Portable Pro Setup, Claude Code Cli.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-11-29",
       "name": "oathburn",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-16T18:40:04Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-16",
-      "name": "RegisterHub",
-      "full_name": "waw666waw666/RegisterHub",
-      "owner": "waw666waw666",
-      "url": "https://github.com/waw666waw666/RegisterHub",
-      "homepage": "",
-      "stars": 88,
-      "language": "Python",
-      "created_at": "2026-11-16T07:10:32Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "万能注册机模板 | Universal Auto-Registration Template.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
