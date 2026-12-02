@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-11-30T19:01:55.514Z",
+  "generated_at": "2026-12-02T02:11:04.235Z",
   "today": {
-    "date": "2026-11-30",
-    "name": "claude-code-cli-studio-x64",
-    "full_name": "uplandmiller/claude-code-cli-studio-x64",
-    "owner": "uplandmiller",
-    "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+    "date": "2026-12-02",
+    "name": "the-burrow",
+    "full_name": "theNetworkChuck/the-burrow",
+    "owner": "theNetworkChuck",
+    "url": "https://github.com/theNetworkChuck/the-burrow",
     "homepage": "",
-    "stars": 560,
-    "language": "Python",
-    "created_at": "2026-11-30T17:14:24Z",
+    "stars": 156,
+    "language": "TypeScript",
+    "created_at": "2026-12-01T02:06:24Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Crack Patch Activator Portable Pro Setup, Claude Code Cli.",
+    "summary": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "mocasus/unprompted",
-      "url": "https://github.com/mocasus/unprompted",
-      "stars": 463,
-      "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents"
+      "full_name": "SandBar-developer/VIctory-SandBar",
+      "url": "https://github.com/SandBar-developer/VIctory-SandBar",
+      "stars": 65,
+      "description": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)"
     },
     {
-      "full_name": "forthsaddle/cursor-ide-manager-x64",
-      "url": "https://github.com/forthsaddle/cursor-ide-manager-x64",
-      "stars": 214,
-      "description": "Cursor IDE, Cursor IDE Download Free Windows x64, Cursor IDE Crack Patch Activator Portable Pro Setup, Cursor Ide Manager"
+      "full_name": "Spemakqy10k/Schemagate",
+      "url": "https://github.com/Spemakqy10k/Schemagate",
+      "stars": 38,
+      "description": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware tab…"
     },
     {
-      "full_name": "Bjorn364/supermaven-pro-session-manager-v2-x64",
-      "url": "https://github.com/Bjorn364/supermaven-pro-session-manager-v2-x64",
-      "stars": 212,
-      "description": "Supermaven Pro, Supermaven Pro Download Free Windows x64, Supermaven Pro Crack Patch Activator Portable Pro Setup, Supermaven Session Manag…"
+      "full_name": "cjakey188-sketch/CCMonitor",
+      "url": "https://github.com/cjakey188-sketch/CCMonitor",
+      "stars": 40,
+      "description": "面向 Claude Code CLI 开发者的原生防漏哨兵与 IP 纯净度检测面板（macOS Liquid Glass & Windows）| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and pro…"
     },
     {
-      "full_name": "sable3581/claude-code-cli-windows-machine-id-reset",
-      "url": "https://github.com/sable3581/claude-code-cli-windows-machine-id-reset",
-      "stars": 198,
-      "description": "Claude Code CLI Windows Native, Claude Code CLI Windows Native Download Free Windows x64, Claude Code CLI Windows Native Crack Patch Activa…"
+      "full_name": "WoYun520/codefilm-studio",
+      "url": "https://github.com/WoYun520/codefilm-studio",
+      "stars": 34,
+      "description": "1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-02",
+      "name": "the-burrow",
+      "full_name": "theNetworkChuck/the-burrow",
+      "owner": "theNetworkChuck",
+      "url": "https://github.com/theNetworkChuck/the-burrow",
+      "homepage": "",
+      "stars": 156,
+      "language": "TypeScript",
+      "created_at": "2026-12-01T02:06:24Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-11-30",
       "name": "claude-code-cli-studio-x64",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-17T13:38:59Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "The holographic materials of holo.spot for your own three.js scenes, made to be handed to an AI agent.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-17",
-      "name": "inference-optimisation-skill",
-      "full_name": "sybil-solutions/inference-optimisation-skill",
-      "owner": "sybil-solutions",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "homepage": "",
-      "stars": 686,
-      "language": "Python",
-      "created_at": "2026-11-16T18:40:04Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
