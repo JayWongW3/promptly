@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-02T02:11:04.235Z",
+  "generated_at": "2026-12-03T07:04:25.473Z",
   "today": {
-    "date": "2026-12-02",
-    "name": "the-burrow",
-    "full_name": "theNetworkChuck/the-burrow",
-    "owner": "theNetworkChuck",
-    "url": "https://github.com/theNetworkChuck/the-burrow",
+    "date": "2026-12-03",
+    "name": "zapflow",
+    "full_name": "matheusmongarde/zapflow",
+    "owner": "matheusmongarde",
+    "url": "https://github.com/matheusmongarde/zapflow",
     "homepage": "",
-    "stars": 156,
-    "language": "TypeScript",
-    "created_at": "2026-12-01T02:06:24Z",
+    "stars": 286,
+    "language": "JavaScript",
+    "created_at": "2026-12-02T01:45:35Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+    "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "SandBar-developer/VIctory-SandBar",
-      "url": "https://github.com/SandBar-developer/VIctory-SandBar",
-      "stars": 65,
-      "description": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)"
+      "full_name": "kasonye/browser-pilot",
+      "url": "https://github.com/kasonye/browser-pilot",
+      "stars": 55,
+      "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents."
     },
     {
-      "full_name": "Spemakqy10k/Schemagate",
-      "url": "https://github.com/Spemakqy10k/Schemagate",
-      "stars": 38,
-      "description": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware tab…"
+      "full_name": "AI-Prompt-Development/prompt-engineering-guide",
+      "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
+      "stars": 11,
+      "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-sou…"
     },
     {
-      "full_name": "cjakey188-sketch/CCMonitor",
-      "url": "https://github.com/cjakey188-sketch/CCMonitor",
-      "stars": 40,
-      "description": "面向 Claude Code CLI 开发者的原生防漏哨兵与 IP 纯净度检测面板（macOS Liquid Glass & Windows）| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and pro…"
+      "full_name": "AI-Prompt-Development/ai-system-prompt-collection",
+      "url": "https://github.com/AI-Prompt-Development/ai-system-prompt-collection",
+      "stars": 11,
+      "description": "Battle-tested system prompts for AI assistants — customer service, coding, writing, analysis"
     },
     {
-      "full_name": "WoYun520/codefilm-studio",
-      "url": "https://github.com/WoYun520/codefilm-studio",
-      "stars": 34,
-      "description": "1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)"
+      "full_name": "AI-Prompt-Development/llm-token-optimization",
+      "url": "https://github.com/AI-Prompt-Development/llm-token-optimization",
+      "stars": 11,
+      "description": "Token efficiency strategies for LLMs — reduce API costs by 30-70% without sacrificing quality"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-03",
+      "name": "zapflow",
+      "full_name": "matheusmongarde/zapflow",
+      "owner": "matheusmongarde",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "homepage": "",
+      "stars": 286,
+      "language": "JavaScript",
+      "created_at": "2026-12-02T01:45:35Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-02",
       "name": "the-burrow",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-18T17:54:29Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Claude Code plugin that turns GTA 6 streams into paid vertical clips: live campaigns, trending videos, best moments, 9:16 cuts with hooks, captions and credits.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-18",
-      "name": "holospot",
-      "full_name": "dmitrykurash/holospot",
-      "owner": "dmitrykurash",
-      "url": "https://github.com/dmitrykurash/holospot",
-      "homepage": "https://www.holo.spot",
-      "stars": 132,
-      "language": "TypeScript",
-      "created_at": "2026-11-17T13:38:59Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "The holographic materials of holo.spot for your own three.js scenes, made to be handed to an AI agent.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
