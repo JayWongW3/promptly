@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-03T07:04:25.473Z",
+  "generated_at": "2026-12-04T14:43:32.725Z",
   "today": {
-    "date": "2026-12-03",
-    "name": "zapflow",
-    "full_name": "matheusmongarde/zapflow",
-    "owner": "matheusmongarde",
-    "url": "https://github.com/matheusmongarde/zapflow",
-    "homepage": "",
-    "stars": 286,
-    "language": "JavaScript",
-    "created_at": "2026-12-02T01:45:35Z",
+    "date": "2026-12-04",
+    "name": "dictator-win",
+    "full_name": "sarvarbekabdupattoyev/dictator-win",
+    "owner": "sarvarbekabdupattoyev",
+    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+    "homepage": "https://diktator.uz",
+    "stars": 663,
+    "language": "Python",
+    "created_at": "2026-12-03T11:33:09Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+    "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "kasonye/browser-pilot",
-      "url": "https://github.com/kasonye/browser-pilot",
-      "stars": 55,
-      "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents."
+      "full_name": "AvalancheTurkey/Claude-BugHunter-Lite",
+      "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+      "stars": 210,
+      "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with o…"
     },
     {
-      "full_name": "AI-Prompt-Development/prompt-engineering-guide",
-      "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
-      "stars": 11,
-      "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-sou…"
+      "full_name": "CityChampionBoutique/orca-community",
+      "url": "https://github.com/CityChampionBoutique/orca-community",
+      "stars": 210,
+      "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and…"
     },
     {
-      "full_name": "AI-Prompt-Development/ai-system-prompt-collection",
-      "url": "https://github.com/AI-Prompt-Development/ai-system-prompt-collection",
-      "stars": 11,
-      "description": "Battle-tested system prompts for AI assistants — customer service, coding, writing, analysis"
+      "full_name": "Spymcconnector/hyperframes-studio-plus",
+      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+      "stars": 210,
+      "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, ex…"
     },
     {
-      "full_name": "AI-Prompt-Development/llm-token-optimization",
-      "url": "https://github.com/AI-Prompt-Development/llm-token-optimization",
-      "stars": 11,
-      "description": "Token efficiency strategies for LLMs — reduce API costs by 30-70% without sacrificing quality"
+      "full_name": "Beingmogutter/t3code-extended",
+      "url": "https://github.com/Beingmogutter/t3code-extended",
+      "stars": 208,
+      "description": "Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, the…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-04",
+      "name": "dictator-win",
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "owner": "sarvarbekabdupattoyev",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "homepage": "https://diktator.uz",
+      "stars": 663,
+      "language": "Python",
+      "created_at": "2026-12-03T11:33:09Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-03",
       "name": "zapflow",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-19T10:00:43Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-19",
-      "name": "gtavi-claudecode",
-      "full_name": "Bodila51/gtavi-claudecode",
-      "owner": "Bodila51",
-      "url": "https://github.com/Bodila51/gtavi-claudecode",
-      "homepage": "",
-      "stars": 423,
-      "language": "Python",
-      "created_at": "2026-11-18T17:54:29Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Claude Code plugin that turns GTA 6 streams into paid vertical clips: live campaigns, trending videos, best moments, 9:16 cuts with hooks, captions and credits.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
