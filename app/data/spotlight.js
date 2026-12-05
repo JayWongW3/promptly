@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-04T14:43:32.725Z",
+  "generated_at": "2026-12-05T15:31:14.108Z",
   "today": {
-    "date": "2026-12-04",
-    "name": "dictator-win",
-    "full_name": "sarvarbekabdupattoyev/dictator-win",
-    "owner": "sarvarbekabdupattoyev",
-    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-    "homepage": "https://diktator.uz",
-    "stars": 663,
-    "language": "Python",
-    "created_at": "2026-12-03T11:33:09Z",
+    "date": "2026-12-05",
+    "name": "mit-institute-free-ai-api",
+    "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+    "owner": "rinbayconra1977",
+    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "homepage": "",
+    "stars": 699,
+    "language": "",
+    "created_at": "2026-12-04T15:01:52Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+    "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "stars": 686,
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, O…"
+    },
+    {
+      "full_name": "Spymcconnector/hyperframes-studio-plus",
+      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+      "stars": 212,
+      "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, ex…"
+    },
+    {
       "full_name": "AvalancheTurkey/Claude-BugHunter-Lite",
       "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
-      "stars": 210,
+      "stars": 209,
       "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with o…"
     },
     {
       "full_name": "CityChampionBoutique/orca-community",
       "url": "https://github.com/CityChampionBoutique/orca-community",
-      "stars": 210,
+      "stars": 209,
       "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and…"
-    },
-    {
-      "full_name": "Spymcconnector/hyperframes-studio-plus",
-      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
-      "stars": 210,
-      "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, ex…"
-    },
-    {
-      "full_name": "Beingmogutter/t3code-extended",
-      "url": "https://github.com/Beingmogutter/t3code-extended",
-      "stars": 208,
-      "description": "Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, the…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-05",
+      "name": "mit-institute-free-ai-api",
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "owner": "rinbayconra1977",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "homepage": "",
+      "stars": 699,
+      "language": "",
+      "created_at": "2026-12-04T15:01:52Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-04",
       "name": "dictator-win",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-20T14:32:43Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-20",
-      "name": "neonclipping",
-      "full_name": "iamajmeena/neonclipping",
-      "owner": "iamajmeena",
-      "url": "https://github.com/iamajmeena/neonclipping",
-      "homepage": "",
-      "stars": 1046,
-      "language": "Python",
-      "created_at": "2026-11-19T10:00:43Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
