@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-05T15:31:14.108Z",
+  "generated_at": "2026-12-06T15:35:18.180Z",
   "today": {
-    "date": "2026-12-05",
-    "name": "mit-institute-free-ai-api",
-    "full_name": "rinbayconra1977/mit-institute-free-ai-api",
-    "owner": "rinbayconra1977",
-    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "date": "2026-12-06",
+    "name": "gora",
+    "full_name": "coytx/gora",
+    "owner": "coytx",
+    "url": "https://github.com/coytx/gora",
     "homepage": "",
-    "stars": 699,
-    "language": "",
-    "created_at": "2026-12-04T15:01:52Z",
+    "stars": 409,
+    "language": "TypeScript",
+    "created_at": "2026-12-05T15:53:49Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+    "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "stars": 686,
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, O…"
+      "full_name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 199,
+      "description": "Game-Anything: Play Games. Learn Anything"
     },
     {
-      "full_name": "Spymcconnector/hyperframes-studio-plus",
-      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
-      "stars": 212,
-      "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, ex…"
+      "full_name": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "stars": 131,
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified port…"
     },
     {
-      "full_name": "AvalancheTurkey/Claude-BugHunter-Lite",
-      "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
-      "stars": 209,
-      "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with o…"
+      "full_name": "DrCintas/quantum-safe",
+      "url": "https://github.com/DrCintas/quantum-safe",
+      "stars": 101,
+      "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto…"
     },
     {
-      "full_name": "CityChampionBoutique/orca-community",
-      "url": "https://github.com/CityChampionBoutique/orca-community",
-      "stars": 209,
-      "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and…"
+      "full_name": "Eas00000n/persona-loop",
+      "url": "https://github.com/Eas00000n/persona-loop",
+      "stars": 53,
+      "description": "把 AI 角色人设调到「像人在说话」的 Claude Code skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-06",
+      "name": "gora",
+      "full_name": "coytx/gora",
+      "owner": "coytx",
+      "url": "https://github.com/coytx/gora",
+      "homepage": "",
+      "stars": 409,
+      "language": "TypeScript",
+      "created_at": "2026-12-05T15:53:49Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-05",
       "name": "mit-institute-free-ai-api",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-21T14:40:27Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-21",
-      "name": "sprite-stacking",
-      "full_name": "danielwh2/sprite-stacking",
-      "owner": "danielwh2",
-      "url": "https://github.com/danielwh2/sprite-stacking",
-      "homepage": "",
-      "stars": 298,
-      "language": "HTML",
-      "created_at": "2026-11-20T14:32:43Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
