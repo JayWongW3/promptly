@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-06T15:35:18.180Z",
+  "generated_at": "2026-12-07T19:06:52.184Z",
   "today": {
-    "date": "2026-12-06",
-    "name": "gora",
-    "full_name": "coytx/gora",
-    "owner": "coytx",
-    "url": "https://github.com/coytx/gora",
-    "homepage": "",
-    "stars": 409,
-    "language": "TypeScript",
-    "created_at": "2026-12-05T15:53:49Z",
+    "date": "2026-12-07",
+    "name": "Game-Anything",
+    "full_name": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "homepage": "https://agx.cool",
+    "stars": 2136,
+    "language": "JavaScript",
+    "created_at": "2026-12-06T05:12:35Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+    "summary": "Game-Anything: Play Games. Learn Anything.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 199,
-      "description": "Game-Anything: Play Games. Learn Anything"
+      "full_name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 293,
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
     },
     {
-      "full_name": "agnogad/ohmyrust",
-      "url": "https://github.com/agnogad/ohmyrust",
-      "stars": 131,
-      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified port…"
-    },
-    {
-      "full_name": "DrCintas/quantum-safe",
-      "url": "https://github.com/DrCintas/quantum-safe",
-      "stars": 101,
-      "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto…"
+      "full_name": "VoiceStudio-Labs/VoiceStudio",
+      "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+      "stars": 204,
+      "description": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>      AI voice studio. On your device. Clone, design, dub, dictate, tra…"
     },
     {
       "full_name": "Eas00000n/persona-loop",
       "url": "https://github.com/Eas00000n/persona-loop",
-      "stars": 53,
-      "description": "把 AI 角色人设调到「像人在说话」的 Claude Code skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human."
+      "stars": 131,
+      "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human."
+    },
+    {
+      "full_name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "stars": 115,
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-07",
+      "name": "Game-Anything",
+      "full_name": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "homepage": "https://agx.cool",
+      "stars": 2136,
+      "language": "JavaScript",
+      "created_at": "2026-12-06T05:12:35Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Game-Anything: Play Games. Learn Anything.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-06",
       "name": "gora",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-22T16:44:10Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-22",
-      "name": "fast-anything",
-      "full_name": "EL4CTEO/fast-anything",
-      "owner": "EL4CTEO",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
-      "stars": 1023,
-      "language": "Rust",
-      "created_at": "2026-11-21T14:40:27Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
