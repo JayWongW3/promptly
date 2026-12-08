@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-07T19:06:52.184Z",
+  "generated_at": "2026-12-08T18:12:15.959Z",
   "today": {
-    "date": "2026-12-07",
-    "name": "Game-Anything",
-    "full_name": "HKUDS/Game-Anything",
-    "owner": "HKUDS",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "homepage": "https://agx.cool",
-    "stars": 2136,
-    "language": "JavaScript",
-    "created_at": "2026-12-06T05:12:35Z",
+    "date": "2026-12-08",
+    "name": "zword",
+    "full_name": "sai2fast/zword",
+    "owner": "sai2fast",
+    "url": "https://github.com/sai2fast/zword",
+    "homepage": "https://x.com/weezerOSINT",
+    "stars": 1090,
+    "language": "Rust",
+    "created_at": "2026-12-07T06:58:03Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Game-Anything: Play Games. Learn Anything.",
+    "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "stars": 293,
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
-    },
-    {
       "full_name": "VoiceStudio-Labs/VoiceStudio",
       "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
-      "stars": 204,
-      "description": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>      AI voice studio. On your device. Clone, design, dub, dictate, tra…"
+      "stars": 406,
+      "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and curr…"
     },
     {
-      "full_name": "Eas00000n/persona-loop",
-      "url": "https://github.com/Eas00000n/persona-loop",
-      "stars": 131,
-      "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human."
+      "full_name": "machina-exm/machinas-ugc-studio",
+      "url": "https://github.com/machina-exm/machinas-ugc-studio",
+      "stars": 173,
+      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)"
     },
     {
-      "full_name": "QwinkleTee/fastsh",
-      "url": "https://github.com/QwinkleTee/fastsh",
-      "stars": 115,
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+      "full_name": "dmitrykurash/vhs-productions",
+      "url": "https://github.com/dmitrykurash/vhs-productions",
+      "stars": 111,
+      "description": "69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, transitions) and the editor from vhs.p…"
+    },
+    {
+      "full_name": "computer-agent-labs/dew",
+      "url": "https://github.com/computer-agent-labs/dew",
+      "stars": 112,
+      "description": "Dew, a web browser for macOS"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-08",
+      "name": "zword",
+      "full_name": "sai2fast/zword",
+      "owner": "sai2fast",
+      "url": "https://github.com/sai2fast/zword",
+      "homepage": "https://x.com/weezerOSINT",
+      "stars": 1090,
+      "language": "Rust",
+      "created_at": "2026-12-07T06:58:03Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-07",
       "name": "Game-Anything",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-23T08:19:43Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-23",
-      "name": "safe-anything",
-      "full_name": "erkamyaman/safe-anything",
-      "owner": "erkamyaman",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "homepage": "",
-      "stars": 403,
-      "language": "Rust",
-      "created_at": "2026-11-22T16:44:10Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
