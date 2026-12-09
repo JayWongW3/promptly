@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-08T18:12:15.959Z",
+  "generated_at": "2026-12-09T20:45:44.832Z",
   "today": {
-    "date": "2026-12-08",
-    "name": "zword",
-    "full_name": "sai2fast/zword",
-    "owner": "sai2fast",
-    "url": "https://github.com/sai2fast/zword",
-    "homepage": "https://x.com/weezerOSINT",
-    "stars": 1090,
-    "language": "Rust",
-    "created_at": "2026-12-07T06:58:03Z",
+    "date": "2026-12-09",
+    "name": "nano-banana-3-api",
+    "full_name": "bunnymarcus/nano-banana-3-api",
+    "owner": "bunnymarcus",
+    "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+    "homepage": "",
+    "stars": 800,
+    "language": "Python",
+    "created_at": "2026-12-08T20:33:54Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "VoiceStudio-Labs/VoiceStudio",
-      "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
-      "stars": 406,
-      "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and curr…"
+      "full_name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 501,
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
     },
     {
-      "full_name": "machina-exm/machinas-ugc-studio",
-      "url": "https://github.com/machina-exm/machinas-ugc-studio",
-      "stars": 173,
-      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)"
+      "full_name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 230,
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &…"
     },
     {
-      "full_name": "dmitrykurash/vhs-productions",
-      "url": "https://github.com/dmitrykurash/vhs-productions",
-      "stars": 111,
-      "description": "69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, transitions) and the editor from vhs.p…"
-    },
-    {
-      "full_name": "computer-agent-labs/dew",
-      "url": "https://github.com/computer-agent-labs/dew",
+      "full_name": "heuv-technologies/graviola-skills",
+      "url": "https://github.com/heuv-technologies/graviola-skills",
       "stars": 112,
-      "description": "Dew, a web browser for macOS"
+      "description": "Official Graviola workflows for fundraising, go-to-market, and hiring"
+    },
+    {
+      "full_name": "egoist/motionscript",
+      "url": "https://github.com/egoist/motionscript",
+      "stars": 126,
+      "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-09",
+      "name": "nano-banana-3-api",
+      "full_name": "bunnymarcus/nano-banana-3-api",
+      "owner": "bunnymarcus",
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "homepage": "",
+      "stars": 800,
+      "language": "Python",
+      "created_at": "2026-12-08T20:33:54Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-08",
       "name": "zword",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-24T18:02:37Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-24",
-      "name": "browser-capture",
-      "full_name": "duwqijlk/browser-capture",
-      "owner": "duwqijlk",
-      "url": "https://github.com/duwqijlk/browser-capture",
-      "homepage": "",
-      "stars": 190,
-      "language": "JavaScript",
-      "created_at": "2026-11-23T08:19:43Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
