@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-09T20:45:44.832Z",
+  "generated_at": "2026-12-10T22:30:45.248Z",
   "today": {
-    "date": "2026-12-09",
-    "name": "nano-banana-3-api",
-    "full_name": "bunnymarcus/nano-banana-3-api",
-    "owner": "bunnymarcus",
-    "url": "https://github.com/bunnymarcus/nano-banana-3-api",
-    "homepage": "",
-    "stars": 800,
+    "date": "2026-12-10",
+    "name": "quant-trading-math",
+    "full_name": "51bodila/quant-trading-math",
+    "owner": "51bodila",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "homepage": "https://quant-trading-math.fullist.dev",
+    "stars": 3001,
     "language": "Python",
-    "created_at": "2026-12-08T20:33:54Z",
+    "created_at": "2026-12-09T22:03:13Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+    "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "stars": 501,
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
-    },
-    {
       "full_name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 230,
+      "stars": 1576,
       "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &…"
     },
     {
-      "full_name": "heuv-technologies/graviola-skills",
-      "url": "https://github.com/heuv-technologies/graviola-skills",
-      "stars": 112,
-      "description": "Official Graviola workflows for fundraising, go-to-market, and hiring"
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 603,
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Oll…"
     },
     {
-      "full_name": "egoist/motionscript",
-      "url": "https://github.com/egoist/motionscript",
-      "stars": 126,
-      "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin"
+      "full_name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 623,
+      "description": "Deterministic simulation and model-based testing. Verify your code."
+    },
+    {
+      "full_name": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "stars": 223,
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "name": "quant-trading-math",
+      "full_name": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "homepage": "https://quant-trading-math.fullist.dev",
+      "stars": 3001,
+      "language": "Python",
+      "created_at": "2026-12-09T22:03:13Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-09",
       "name": "nano-banana-3-api",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-25T22:18:14Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Goal: an Xbox Series title (your own dump) at a stable 30+ fps on PC without ray tracing, then higher. Porting, not emulating: renderer patches + ahead-of-time shaders, RX 7900 XTX first. No game files.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-25",
-      "name": "victory-fork",
-      "full_name": "fxceless/victory-fork",
-      "owner": "fxceless",
-      "url": "https://github.com/fxceless/victory-fork",
-      "homepage": "",
-      "stars": 2865,
-      "language": "Rust",
-      "created_at": "2026-11-24T18:02:37Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
