@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-10T22:30:45.248Z",
+  "generated_at": "2026-12-11T23:20:40.312Z",
   "today": {
-    "date": "2026-12-10",
-    "name": "quant-trading-math",
-    "full_name": "51bodila/quant-trading-math",
+    "date": "2026-12-11",
+    "name": "all-uncensored-ai",
+    "full_name": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
-    "url": "https://github.com/51bodila/quant-trading-math",
-    "homepage": "https://quant-trading-math.fullist.dev",
-    "stars": 3001,
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "stars": 4899,
     "language": "Python",
-    "created_at": "2026-12-09T22:03:13Z",
+    "created_at": "2026-12-10T16:25:28Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 1576,
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &…"
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 603,
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Oll…"
-    },
-    {
       "full_name": "anomalyco/tear",
       "url": "https://github.com/anomalyco/tear",
-      "stars": 623,
+      "stars": 1491,
       "description": "Deterministic simulation and model-based testing. Verify your code."
     },
     {
-      "full_name": "Jaksenc/icon-design",
-      "url": "https://github.com/Jaksenc/icon-design",
-      "stars": 223,
-      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+      "full_name": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "stars": 251,
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies…"
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 255,
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audi…"
+    },
+    {
+      "full_name": "0xSero/claude-exit",
+      "url": "https://github.com/0xSero/claude-exit",
+      "stars": 184,
+      "description": "Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-11",
+      "name": "all-uncensored-ai",
+      "full_name": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "homepage": "https://0xcodila.com/uncensored-ai/",
+      "stars": 4899,
+      "language": "Python",
+      "created_at": "2026-12-10T16:25:28Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-10",
       "name": "quant-trading-math",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-26T20:57:46Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "NVIDIA experimental development line for Victory Megafork.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-26",
-      "name": "VIctory-7900XTX",
-      "full_name": "avatarmanz/VIctory-7900XTX",
-      "owner": "avatarmanz",
-      "url": "https://github.com/avatarmanz/VIctory-7900XTX",
-      "homepage": "",
-      "stars": 1730,
-      "language": "Rust",
-      "created_at": "2026-11-25T22:18:14Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Goal: an Xbox Series title (your own dump) at a stable 30+ fps on PC without ray tracing, then higher. Porting, not emulating: renderer patches + ahead-of-time shaders, RX 7900 XTX first. No game files.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
