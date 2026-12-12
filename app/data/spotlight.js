@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-11T23:20:40.312Z",
+  "generated_at": "2026-12-12T22:00:29.446Z",
   "today": {
-    "date": "2026-12-11",
-    "name": "all-uncensored-ai",
-    "full_name": "51bodila/all-uncensored-ai",
-    "owner": "51bodila",
-    "url": "https://github.com/51bodila/all-uncensored-ai",
-    "homepage": "https://0xcodila.com/uncensored-ai/",
-    "stars": 4899,
+    "date": "2026-12-12",
+    "name": "ACE-Music-V1-Flash",
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "homepage": "https://acemusic.ai",
+    "stars": 1204,
     "language": "Python",
-    "created_at": "2026-12-10T16:25:28Z",
+    "created_at": "2026-12-11T04:21:45Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "anomalyco/tear",
-      "url": "https://github.com/anomalyco/tear",
-      "stars": 1491,
-      "description": "Deterministic simulation and model-based testing. Verify your code."
+      "full_name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 398,
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app in…"
     },
     {
-      "full_name": "Jonnyhlkw/muse-xkit",
-      "url": "https://github.com/Jonnyhlkw/muse-xkit",
-      "stars": 251,
-      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies…"
+      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "stars": 288,
+      "description": "Compare AI API gateways worldwide by pricing and overall value."
     },
     {
-      "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": 255,
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audi…"
+      "full_name": "blsssdsavip/ai-trading-desk",
+      "url": "https://github.com/blsssdsavip/ai-trading-desk",
+      "stars": 88,
+      "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists."
     },
     {
-      "full_name": "0xSero/claude-exit",
-      "url": "https://github.com/0xSero/claude-exit",
-      "stars": 184,
-      "description": "Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software"
+      "full_name": "Nbill27/Stikman-3D",
+      "url": "https://github.com/Nbill27/Stikman-3D",
+      "stars": 85,
+      "description": "stick-figure story Shorts kit v3 (Blender EEVEE)"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-12",
+      "name": "ACE-Music-V1-Flash",
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "homepage": "https://acemusic.ai",
+      "stars": 1204,
+      "language": "Python",
+      "created_at": "2026-12-11T04:21:45Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-11",
       "name": "all-uncensored-ai",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-28T02:46:41Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Cursor Pro Trial Reset — Cursor Pro Trial Reset & Machine ID.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-27",
-      "name": "victory-nvidia-megafork",
-      "full_name": "rorodev6/victory-nvidia-megafork",
-      "owner": "rorodev6",
-      "url": "https://github.com/rorodev6/victory-nvidia-megafork",
-      "homepage": "",
-      "stars": 175,
-      "language": "Rust",
-      "created_at": "2026-11-26T20:57:46Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "NVIDIA experimental development line for Victory Megafork.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
