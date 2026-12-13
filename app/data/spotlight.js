@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-12T22:00:29.446Z",
+  "generated_at": "2026-12-13T21:24:09.139Z",
   "today": {
-    "date": "2026-12-12",
-    "name": "ACE-Music-V1-Flash",
-    "full_name": "ACE-Music/ACE-Music-V1-Flash",
-    "owner": "ACE-Music",
-    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "homepage": "https://acemusic.ai",
-    "stars": 1204,
+    "date": "2026-12-13",
+    "name": "geminidock",
+    "full_name": "hejingzhouai/geminidock",
+    "owner": "hejingzhouai",
+    "url": "https://github.com/hejingzhouai/geminidock",
+    "homepage": "",
+    "stars": 679,
     "language": "Python",
-    "created_at": "2026-12-11T04:21:45Z",
+    "created_at": "2026-12-12T03:51:51Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "stars": 398,
-      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app in…"
+      "full_name": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "stars": 305,
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex…"
     },
     {
-      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-      "stars": 288,
-      "description": "Compare AI API gateways worldwide by pricing and overall value."
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 177,
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometr…"
     },
     {
-      "full_name": "blsssdsavip/ai-trading-desk",
-      "url": "https://github.com/blsssdsavip/ai-trading-desk",
-      "stars": 88,
-      "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists."
+      "full_name": "WinkLore/cartoon-shorts-kit",
+      "url": "https://github.com/WinkLore/cartoon-shorts-kit",
+      "stars": 48,
+      "description": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scen…"
     },
     {
-      "full_name": "Nbill27/Stikman-3D",
-      "url": "https://github.com/Nbill27/Stikman-3D",
-      "stars": 85,
-      "description": "stick-figure story Shorts kit v3 (Blender EEVEE)"
+      "full_name": "Phantom-Con-Artist/unparalleled-motion-design",
+      "url": "https://github.com/Phantom-Con-Artist/unparalleled-motion-design",
+      "stars": 54,
+      "description": "Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-13",
+      "name": "geminidock",
+      "full_name": "hejingzhouai/geminidock",
+      "owner": "hejingzhouai",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "homepage": "",
+      "stars": 679,
+      "language": "Python",
+      "created_at": "2026-12-12T03:51:51Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-12",
       "name": "ACE-Music-V1-Flash",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-28T22:02:02Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-28",
-      "name": "cursor-pro-trial-reset",
-      "full_name": "RenjunLefevre/cursor-pro-trial-reset",
-      "owner": "RenjunLefevre",
-      "url": "https://github.com/RenjunLefevre/cursor-pro-trial-reset",
-      "homepage": "",
-      "stars": 202,
-      "language": "Go",
-      "created_at": "2026-11-28T02:46:41Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Cursor Pro Trial Reset — Cursor Pro Trial Reset & Machine ID.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
