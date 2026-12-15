@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-13T21:24:09.139Z",
+  "generated_at": "2026-12-15T01:27:22.527Z",
   "today": {
-    "date": "2026-12-13",
-    "name": "geminidock",
-    "full_name": "hejingzhouai/geminidock",
-    "owner": "hejingzhouai",
-    "url": "https://github.com/hejingzhouai/geminidock",
+    "date": "2026-12-15",
+    "name": "well-architected",
+    "full_name": "DrHazemAli/well-architected",
+    "owner": "DrHazemAli",
+    "url": "https://github.com/DrHazemAli/well-architected",
     "homepage": "",
-    "stars": 679,
+    "stars": 98,
     "language": "Python",
-    "created_at": "2026-12-12T03:51:51Z",
+    "created_at": "2026-12-14T11:53:41Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI.",
+    "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised ide…",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "xsser/agx",
-      "url": "https://github.com/xsser/agx",
-      "stars": 305,
-      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex…"
+      "full_name": "A7s-AI/a7s-builder",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "stars": 43,
+      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (…"
     },
     {
-      "full_name": "cayden970207/nb3-pixel-character-craft",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "stars": 177,
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometr…"
+      "full_name": "xCONEx/estilo-mongarde",
+      "url": "https://github.com/xCONEx/estilo-mongarde",
+      "stars": 41,
+      "description": "Skill do Claude Code com o estilo visual de Matheus Mongarde (ZapFlow OS, MIT)"
     },
     {
-      "full_name": "WinkLore/cartoon-shorts-kit",
-      "url": "https://github.com/WinkLore/cartoon-shorts-kit",
-      "stars": 48,
-      "description": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scen…"
+      "full_name": "kamal20122012/paper-explainer",
+      "url": "https://github.com/kamal20122012/paper-explainer",
+      "stars": 34,
+      "description": "Claude Code plugin: turn any research paper into a narrated, animated explainer video"
     },
     {
-      "full_name": "Phantom-Con-Artist/unparalleled-motion-design",
-      "url": "https://github.com/Phantom-Con-Artist/unparalleled-motion-design",
-      "stars": 54,
-      "description": "Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins…"
+      "full_name": "hone1er/orbitscan-studio",
+      "url": "https://github.com/hone1er/orbitscan-studio",
+      "stars": 26,
+      "description": "Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-15",
+      "name": "well-architected",
+      "full_name": "DrHazemAli/well-architected",
+      "owner": "DrHazemAli",
+      "url": "https://github.com/DrHazemAli/well-architected",
+      "homepage": "",
+      "stars": 98,
+      "language": "Python",
+      "created_at": "2026-12-14T11:53:41Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised ide…",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-13",
       "name": "geminidock",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-11-30T17:14:24Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Crack Patch Activator Portable Pro Setup, Claude Code Cli.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-29",
-      "name": "oathburn",
-      "full_name": "Oathbreaker-AI/oathburn",
-      "owner": "Oathbreaker-AI",
-      "url": "https://github.com/Oathbreaker-AI/oathburn",
-      "homepage": "https://oathbreaker.ai",
-      "stars": 67,
-      "language": "Python",
-      "created_at": "2026-11-28T22:02:02Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
