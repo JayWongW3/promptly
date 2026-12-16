@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-15T01:27:22.527Z",
+  "generated_at": "2026-12-16T02:14:59.661Z",
   "today": {
-    "date": "2026-12-15",
-    "name": "well-architected",
-    "full_name": "DrHazemAli/well-architected",
-    "owner": "DrHazemAli",
-    "url": "https://github.com/DrHazemAli/well-architected",
-    "homepage": "",
-    "stars": 98,
+    "date": "2026-12-16",
+    "name": "freefall",
+    "full_name": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "homepage": "freefall.run",
+    "stars": 7512,
     "language": "Python",
-    "created_at": "2026-12-14T11:53:41Z",
+    "created_at": "2026-12-15T00:03:35Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised ide…",
+    "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "A7s-AI/a7s-builder",
-      "url": "https://github.com/A7s-AI/a7s-builder",
-      "stars": 43,
-      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (…"
+      "full_name": "EschatiaLabs/localdive",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "stars": 188,
+      "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Ta…"
     },
     {
-      "full_name": "xCONEx/estilo-mongarde",
-      "url": "https://github.com/xCONEx/estilo-mongarde",
-      "stars": 41,
-      "description": "Skill do Claude Code com o estilo visual de Matheus Mongarde (ZapFlow OS, MIT)"
+      "full_name": "current/matter",
+      "url": "https://github.com/current/matter",
+      "stars": 215,
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
-      "full_name": "kamal20122012/paper-explainer",
-      "url": "https://github.com/kamal20122012/paper-explainer",
-      "stars": 34,
-      "description": "Claude Code plugin: turn any research paper into a narrated, animated explainer video"
+      "full_name": "0xSero/obliterate-model",
+      "url": "https://github.com/0xSero/obliterate-model",
+      "stars": 112,
+      "description": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, specu…"
     },
     {
-      "full_name": "hone1er/orbitscan-studio",
-      "url": "https://github.com/hone1er/orbitscan-studio",
-      "stars": 26,
-      "description": "Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-…"
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": 88,
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-16",
+      "name": "freefall",
+      "full_name": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "homepage": "freefall.run",
+      "stars": 7512,
+      "language": "Python",
+      "created_at": "2026-12-15T00:03:35Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-15",
       "name": "well-architected",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-01T02:06:24Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-11-30",
-      "name": "claude-code-cli-studio-x64",
-      "full_name": "uplandmiller/claude-code-cli-studio-x64",
-      "owner": "uplandmiller",
-      "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
-      "homepage": "",
-      "stars": 560,
-      "language": "Python",
-      "created_at": "2026-11-30T17:14:24Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Crack Patch Activator Portable Pro Setup, Claude Code Cli.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
