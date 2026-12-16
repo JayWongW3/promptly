@@ -1,6 +1,6 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-16T02:14:59.661Z",
+  "generated_at": "2026-12-16T17:07:22.238Z",
   "today": {
     "date": "2026-12-16",
     "name": "freefall",
@@ -8,7 +8,7 @@ window.DAILY_SPOTLIGHT = {
     "owner": "walidboulanouar",
     "url": "https://github.com/walidboulanouar/freefall",
     "homepage": "freefall.run",
-    "stars": 7512,
+    "stars": 16134,
     "language": "Python",
     "created_at": "2026-12-15T00:03:35Z",
     "headline": "Someone made a project with Claude today!",
@@ -19,28 +19,28 @@ window.DAILY_SPOTLIGHT = {
   },
   "others": [
     {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": 703,
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model…"
+    },
+    {
+      "full_name": "icodehq/icode-dive",
+      "url": "https://github.com/icodehq/icode-dive",
+      "stars": 498,
+      "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CL…"
+    },
+    {
       "full_name": "EschatiaLabs/localdive",
       "url": "https://github.com/EschatiaLabs/localdive",
-      "stars": 188,
+      "stars": 286,
       "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Ta…"
     },
     {
-      "full_name": "current/matter",
-      "url": "https://github.com/current/matter",
-      "stars": 215,
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
-    },
-    {
-      "full_name": "0xSero/obliterate-model",
-      "url": "https://github.com/0xSero/obliterate-model",
-      "stars": 112,
-      "description": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, specu…"
-    },
-    {
-      "full_name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": 88,
-      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model…"
+      "full_name": "naklecha/caramel-2",
+      "url": "https://github.com/naklecha/caramel-2",
+      "stars": 317,
+      "description": "Caramel-2, a voice model that runs on your MacBook"
     }
   ],
   "history": [
@@ -51,7 +51,7 @@ window.DAILY_SPOTLIGHT = {
       "owner": "walidboulanouar",
       "url": "https://github.com/walidboulanouar/freefall",
       "homepage": "freefall.run",
-      "stars": 7512,
+      "stars": 16134,
       "language": "Python",
       "created_at": "2026-12-15T00:03:35Z",
       "headline": "Someone made a project with Claude today!",
