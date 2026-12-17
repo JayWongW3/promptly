@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-16T17:07:22.238Z",
+  "generated_at": "2026-12-17T12:54:42.428Z",
   "today": {
-    "date": "2026-12-16",
-    "name": "freefall",
-    "full_name": "walidboulanouar/freefall",
-    "owner": "walidboulanouar",
-    "url": "https://github.com/walidboulanouar/freefall",
-    "homepage": "freefall.run",
-    "stars": 16134,
+    "date": "2026-12-17",
+    "name": "caramel-2",
+    "full_name": "naklecha/caramel-2",
+    "owner": "naklecha",
+    "url": "https://github.com/naklecha/caramel-2",
+    "homepage": "",
+    "stars": 571,
     "language": "Python",
-    "created_at": "2026-12-15T00:03:35Z",
+    "created_at": "2026-12-16T01:37:29Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "summary": "Caramel-2, a voice model that runs on your MacBook.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": 703,
-      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model…"
+      "full_name": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "stars": 450,
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
     },
     {
-      "full_name": "icodehq/icode-dive",
-      "url": "https://github.com/icodehq/icode-dive",
-      "stars": 498,
-      "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CL…"
+      "full_name": "xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "stars": 414,
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
     },
     {
-      "full_name": "EschatiaLabs/localdive",
-      "url": "https://github.com/EschatiaLabs/localdive",
-      "stars": 286,
-      "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Ta…"
+      "full_name": "witnesstodark/broken-sky",
+      "url": "https://github.com/witnesstodark/broken-sky",
+      "stars": 166,
+      "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it."
     },
     {
-      "full_name": "naklecha/caramel-2",
-      "url": "https://github.com/naklecha/caramel-2",
-      "stars": 317,
-      "description": "Caramel-2, a voice model that runs on your MacBook"
+      "full_name": "wesbos/freshbos",
+      "url": "https://github.com/wesbos/freshbos",
+      "stars": 212,
+      "description": "Self-hosted invoicing and accounting software for Freshbooks refugees "
     }
   ],
   "history": [
+    {
+      "date": "2026-12-17",
+      "name": "caramel-2",
+      "full_name": "naklecha/caramel-2",
+      "owner": "naklecha",
+      "url": "https://github.com/naklecha/caramel-2",
+      "homepage": "",
+      "stars": 571,
+      "language": "Python",
+      "created_at": "2026-12-16T01:37:29Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Caramel-2, a voice model that runs on your MacBook.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-16",
       "name": "freefall",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-02T01:45:35Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-02",
-      "name": "the-burrow",
-      "full_name": "theNetworkChuck/the-burrow",
-      "owner": "theNetworkChuck",
-      "url": "https://github.com/theNetworkChuck/the-burrow",
-      "homepage": "",
-      "stars": 156,
-      "language": "TypeScript",
-      "created_at": "2026-12-01T02:06:24Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
