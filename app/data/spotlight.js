@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-17T12:54:42.428Z",
+  "generated_at": "2026-12-18T12:35:04.317Z",
   "today": {
-    "date": "2026-12-17",
-    "name": "caramel-2",
-    "full_name": "naklecha/caramel-2",
-    "owner": "naklecha",
-    "url": "https://github.com/naklecha/caramel-2",
-    "homepage": "",
-    "stars": 571,
-    "language": "Python",
-    "created_at": "2026-12-16T01:37:29Z",
+    "date": "2026-12-18",
+    "name": "jr-agent",
+    "full_name": "Jingran96/jr-agent",
+    "owner": "Jingran96",
+    "url": "https://github.com/Jingran96/jr-agent",
+    "homepage": "https://jragent.app",
+    "stars": 94,
+    "language": "JavaScript",
+    "created_at": "2026-12-17T06:18:27Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Caramel-2, a voice model that runs on your MacBook.",
+    "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "stars": 450,
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
+      "full_name": "cayden970207/nb3-pixel-scene-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+      "stars": 125,
+      "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game s…"
     },
     {
-      "full_name": "xzx34/PaperDraw",
-      "url": "https://github.com/xzx34/PaperDraw",
-      "stars": 414,
-      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+      "full_name": "ndragun92/gamedev-craft",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "stars": 108,
+      "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claud…"
     },
     {
-      "full_name": "witnesstodark/broken-sky",
-      "url": "https://github.com/witnesstodark/broken-sky",
-      "stars": 166,
-      "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it."
+      "full_name": "liliMozi/pathfinder",
+      "url": "https://github.com/liliMozi/pathfinder",
+      "stars": 117,
+      "description": "Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field guides."
     },
     {
-      "full_name": "wesbos/freshbos",
-      "url": "https://github.com/wesbos/freshbos",
-      "stars": 212,
-      "description": "Self-hosted invoicing and accounting software for Freshbooks refugees "
+      "full_name": "ZeeMaicee/project-blueprint",
+      "url": "https://github.com/ZeeMaicee/project-blueprint",
+      "stars": 89,
+      "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.m…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-18",
+      "name": "jr-agent",
+      "full_name": "Jingran96/jr-agent",
+      "owner": "Jingran96",
+      "url": "https://github.com/Jingran96/jr-agent",
+      "homepage": "https://jragent.app",
+      "stars": 94,
+      "language": "JavaScript",
+      "created_at": "2026-12-17T06:18:27Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-17",
       "name": "caramel-2",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-03T11:33:09Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-03",
-      "name": "zapflow",
-      "full_name": "matheusmongarde/zapflow",
-      "owner": "matheusmongarde",
-      "url": "https://github.com/matheusmongarde/zapflow",
-      "homepage": "",
-      "stars": 286,
-      "language": "JavaScript",
-      "created_at": "2026-12-02T01:45:35Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
