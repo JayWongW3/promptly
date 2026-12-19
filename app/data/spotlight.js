@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-18T12:35:04.317Z",
+  "generated_at": "2026-12-19T11:56:13.066Z",
   "today": {
-    "date": "2026-12-18",
-    "name": "jr-agent",
-    "full_name": "Jingran96/jr-agent",
-    "owner": "Jingran96",
-    "url": "https://github.com/Jingran96/jr-agent",
-    "homepage": "https://jragent.app",
-    "stars": 94,
-    "language": "JavaScript",
-    "created_at": "2026-12-17T06:18:27Z",
+    "date": "2026-12-19",
+    "name": "sc-stardeck-plugin",
+    "full_name": "cig-oss/sc-stardeck-plugin",
+    "owner": "cig-oss",
+    "url": "https://github.com/cig-oss/sc-stardeck-plugin",
+    "homepage": "",
+    "stars": 128,
+    "language": "Rust",
+    "created_at": "2026-12-18T02:31:02Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
+    "summary": "Star Citizen StreamDeck Plugin.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "cayden970207/nb3-pixel-scene-craft",
-      "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
-      "stars": 125,
-      "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game s…"
+      "full_name": "DanteboIz420/immersive-section-skill",
+      "url": "https://github.com/DanteboIz420/immersive-section-skill",
+      "stars": 133,
+      "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply."
     },
     {
-      "full_name": "ndragun92/gamedev-craft",
-      "url": "https://github.com/ndragun92/gamedev-craft",
-      "stars": 108,
-      "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claud…"
+      "full_name": "0xCodez/astra-3d-studio",
+      "url": "https://github.com/0xCodez/astra-3d-studio",
+      "stars": 101,
+      "description": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine."
     },
     {
-      "full_name": "liliMozi/pathfinder",
-      "url": "https://github.com/liliMozi/pathfinder",
-      "stars": 117,
-      "description": "Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field guides."
+      "full_name": "andyhuo520/ink-in-motion",
+      "url": "https://github.com/andyhuo520/ink-in-motion",
+      "stars": 79,
+      "description": "万物入画 · Ink in Motion | 中国工艺微距短片 Skill，含 20 支案例和中英文指南。Create short films with ink, porcelain, embroidery and paper cutting. Explore 20 films…"
     },
     {
-      "full_name": "ZeeMaicee/project-blueprint",
-      "url": "https://github.com/ZeeMaicee/project-blueprint",
-      "stars": 89,
-      "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.m…"
+      "full_name": "Newzil-git/3DWorldBuilding.skill",
+      "url": "https://github.com/Newzil-git/3DWorldBuilding.skill",
+      "stars": 64,
+      "description": "Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-19",
+      "name": "sc-stardeck-plugin",
+      "full_name": "cig-oss/sc-stardeck-plugin",
+      "owner": "cig-oss",
+      "url": "https://github.com/cig-oss/sc-stardeck-plugin",
+      "homepage": "",
+      "stars": 128,
+      "language": "Rust",
+      "created_at": "2026-12-18T02:31:02Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Star Citizen StreamDeck Plugin.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-18",
       "name": "jr-agent",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-04T15:01:52Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-04",
-      "name": "dictator-win",
-      "full_name": "sarvarbekabdupattoyev/dictator-win",
-      "owner": "sarvarbekabdupattoyev",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "homepage": "https://diktator.uz",
-      "stars": 663,
-      "language": "Python",
-      "created_at": "2026-12-03T11:33:09Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
