@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-19T11:56:13.066Z",
+  "generated_at": "2026-12-20T12:03:11.651Z",
   "today": {
-    "date": "2026-12-19",
-    "name": "sc-stardeck-plugin",
-    "full_name": "cig-oss/sc-stardeck-plugin",
-    "owner": "cig-oss",
-    "url": "https://github.com/cig-oss/sc-stardeck-plugin",
+    "date": "2026-12-20",
+    "name": "Claude-Code-73-agents",
+    "full_name": "outsidejaguarhope/Claude-Code-73-agents",
+    "owner": "outsidejaguarhope",
+    "url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
     "homepage": "",
-    "stars": 128,
-    "language": "Rust",
-    "created_at": "2026-12-18T02:31:02Z",
+    "stars": 71,
+    "language": "",
+    "created_at": "2026-12-19T18:44:19Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Star Citizen StreamDeck Plugin.",
+    "summary": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "DanteboIz420/immersive-section-skill",
-      "url": "https://github.com/DanteboIz420/immersive-section-skill",
-      "stars": 133,
-      "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply."
+      "full_name": "ChenHanWu-AI/trayas-blog",
+      "url": "https://github.com/ChenHanWu-AI/trayas-blog",
+      "stars": 27,
+      "description": "AI 时代的轻量个人博客 · Bilingual Astro blog with a docs-style reader, SEO, GEO, llms.txt and AI-assisted publishing. No database required."
     },
     {
-      "full_name": "0xCodez/astra-3d-studio",
-      "url": "https://github.com/0xCodez/astra-3d-studio",
-      "stars": 101,
-      "description": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine."
+      "full_name": "TheRealAfsan/Enter-the-Matrix-Remastered",
+      "url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered",
+      "stars": 75,
+      "description": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your ow…"
     },
     {
-      "full_name": "andyhuo520/ink-in-motion",
-      "url": "https://github.com/andyhuo520/ink-in-motion",
-      "stars": 79,
-      "description": "万物入画 · Ink in Motion | 中国工艺微距短片 Skill，含 20 支案例和中英文指南。Create short films with ink, porcelain, embroidery and paper cutting. Explore 20 films…"
+      "full_name": "abhinxx/kaoly-hackathon-2026",
+      "url": "https://github.com/abhinxx/kaoly-hackathon-2026",
+      "stars": 24,
+      "description": "Kaoly Hackathon Paris 2026: rebuild a 150-person French company from two years of raw operational data."
     },
     {
-      "full_name": "Newzil-git/3DWorldBuilding.skill",
-      "url": "https://github.com/Newzil-git/3DWorldBuilding.skill",
-      "stars": 64,
-      "description": "Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents."
+      "full_name": "stvlynn/build-live2d",
+      "url": "https://github.com/stvlynn/build-live2d",
+      "stars": 47,
+      "description": "Live2D production skill for AI agents, from character turnarounds to Cubism rigging and frame-by-frame VTube Studio review."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-20",
+      "name": "Claude-Code-73-agents",
+      "full_name": "outsidejaguarhope/Claude-Code-73-agents",
+      "owner": "outsidejaguarhope",
+      "url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
+      "homepage": "",
+      "stars": 71,
+      "language": "",
+      "created_at": "2026-12-19T18:44:19Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-19",
       "name": "sc-stardeck-plugin",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-05T15:53:49Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-05",
-      "name": "mit-institute-free-ai-api",
-      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
-      "owner": "rinbayconra1977",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "homepage": "",
-      "stars": 699,
-      "language": "",
-      "created_at": "2026-12-04T15:01:52Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
