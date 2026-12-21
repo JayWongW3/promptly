@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-20T12:03:11.651Z",
+  "generated_at": "2026-12-21T15:00:22.311Z",
   "today": {
-    "date": "2026-12-20",
-    "name": "Claude-Code-73-agents",
-    "full_name": "outsidejaguarhope/Claude-Code-73-agents",
-    "owner": "outsidejaguarhope",
-    "url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
-    "homepage": "",
-    "stars": 71,
-    "language": "",
-    "created_at": "2026-12-19T18:44:19Z",
+    "date": "2026-12-21",
+    "name": "tailwind-shadcn-kit",
+    "full_name": "openidumber/tailwind-shadcn-kit",
+    "owner": "openidumber",
+    "url": "https://github.com/openidumber/tailwind-shadcn-kit",
+    "homepage": "https://skills.sh/openidumber/tailwind-shadcn-kit",
+    "stars": 326,
+    "language": "JavaScript",
+    "created_at": "2026-12-21T08:31:14Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots.",
+    "summary": "Curated Agent Skills for Tailwind CSS v4, shadcn/ui components, Radix primitives, OKLCH design tokens, and accessible UI architecture.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "ChenHanWu-AI/trayas-blog",
-      "url": "https://github.com/ChenHanWu-AI/trayas-blog",
-      "stars": 27,
-      "description": "AI 时代的轻量个人博客 · Bilingual Astro blog with a docs-style reader, SEO, GEO, llms.txt and AI-assisted publishing. No database required."
+      "full_name": "falconer1340/vector-search-rag-kit",
+      "url": "https://github.com/falconer1340/vector-search-rag-kit",
+      "stars": 326,
+      "description": "Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf."
     },
     {
-      "full_name": "TheRealAfsan/Enter-the-Matrix-Remastered",
-      "url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered",
-      "stars": 75,
-      "description": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your ow…"
+      "full_name": "teresamelendez/kling-ai-video-luma-dream-machine-kit",
+      "url": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit",
+      "stars": 326,
+      "description": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf)."
     },
     {
-      "full_name": "abhinxx/kaoly-hackathon-2026",
-      "url": "https://github.com/abhinxx/kaoly-hackathon-2026",
-      "stars": 24,
-      "description": "Kaoly Hackathon Paris 2026: rebuild a 150-person French company from two years of raw operational data."
+      "full_name": "trailansible/rust-golang-kit",
+      "url": "https://github.com/trailansible/rust-golang-kit",
+      "stars": 326,
+      "description": "Systems engineering Agent Skills for Rust, Axum, Tokio async runtimes, Tauri v2 desktop apps, WebAssembly, and Go microservices."
     },
     {
-      "full_name": "stvlynn/build-live2d",
-      "url": "https://github.com/stvlynn/build-live2d",
-      "stars": 47,
-      "description": "Live2D production skill for AI agents, from character turnarounds to Cubism rigging and frame-by-frame VTube Studio review."
+      "full_name": "lumen160/threejs-gamedev-kit",
+      "url": "https://github.com/lumen160/threejs-gamedev-kit",
+      "stars": 326,
+      "description": "3D graphics, creative coding, and game development Agent Skills for Three.js, React Three Fiber (R3F), WebGL shaders, GSAP, Unity, Unreal,…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-21",
+      "name": "tailwind-shadcn-kit",
+      "full_name": "openidumber/tailwind-shadcn-kit",
+      "owner": "openidumber",
+      "url": "https://github.com/openidumber/tailwind-shadcn-kit",
+      "homepage": "https://skills.sh/openidumber/tailwind-shadcn-kit",
+      "stars": 326,
+      "language": "JavaScript",
+      "created_at": "2026-12-21T08:31:14Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Curated Agent Skills for Tailwind CSS v4, shadcn/ui components, Radix primitives, OKLCH design tokens, and accessible UI architecture.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-20",
       "name": "Claude-Code-73-agents",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-06T05:12:35Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Game-Anything: Play Games. Learn Anything.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-06",
-      "name": "gora",
-      "full_name": "coytx/gora",
-      "owner": "coytx",
-      "url": "https://github.com/coytx/gora",
-      "homepage": "",
-      "stars": 409,
-      "language": "TypeScript",
-      "created_at": "2026-12-05T15:53:49Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
