@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-21T15:00:22.311Z",
+  "generated_at": "2026-12-22T13:53:42.662Z",
   "today": {
-    "date": "2026-12-21",
-    "name": "tailwind-shadcn-kit",
-    "full_name": "openidumber/tailwind-shadcn-kit",
-    "owner": "openidumber",
-    "url": "https://github.com/openidumber/tailwind-shadcn-kit",
-    "homepage": "https://skills.sh/openidumber/tailwind-shadcn-kit",
-    "stars": 326,
-    "language": "JavaScript",
-    "created_at": "2026-12-21T08:31:14Z",
+    "date": "2026-12-22",
+    "name": "weixin-runtime",
+    "full_name": "ninehills/weixin-runtime",
+    "owner": "ninehills",
+    "url": "https://github.com/ninehills/weixin-runtime",
+    "homepage": "",
+    "stars": 68,
+    "language": "Rust",
+    "created_at": "2026-12-21T14:59:46Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Curated Agent Skills for Tailwind CSS v4, shadcn/ui components, Radix primitives, OKLCH design tokens, and accessible UI architecture.",
+    "summary": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "falconer1340/vector-search-rag-kit",
-      "url": "https://github.com/falconer1340/vector-search-rag-kit",
-      "stars": 326,
-      "description": "Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf."
+      "full_name": "Motionsites-AI/walk-in-skill",
+      "url": "https://github.com/Motionsites-AI/walk-in-skill",
+      "stars": 159,
+      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source wal…"
     },
     {
-      "full_name": "teresamelendez/kling-ai-video-luma-dream-machine-kit",
-      "url": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit",
-      "stars": 326,
-      "description": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf)."
+      "full_name": "xaronnn/anthropic-ip-blocklist",
+      "url": "https://github.com/xaronnn/anthropic-ip-blocklist",
+      "stars": 56,
+      "description": "Block ClaudeBot and Anthropic crawlers by IP or User-Agent. Guided Cloudflare WAF setup, NGINX, Apache, Caddy, HAProxy, nftables and IPv4/I…"
     },
     {
-      "full_name": "trailansible/rust-golang-kit",
-      "url": "https://github.com/trailansible/rust-golang-kit",
-      "stars": 326,
-      "description": "Systems engineering Agent Skills for Rust, Axum, Tokio async runtimes, Tauri v2 desktop apps, WebAssembly, and Go microservices."
+      "full_name": "RitOnchain/open-fable-alternatives",
+      "url": "https://github.com/RitOnchain/open-fable-alternatives",
+      "stars": 84,
+      "description": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, codi…"
     },
     {
-      "full_name": "lumen160/threejs-gamedev-kit",
-      "url": "https://github.com/lumen160/threejs-gamedev-kit",
-      "stars": 326,
-      "description": "3D graphics, creative coding, and game development Agent Skills for Three.js, React Three Fiber (R3F), WebGL shaders, GSAP, Unity, Unreal,…"
+      "full_name": "pingdotgg/ts-rattle",
+      "url": "https://github.com/pingdotgg/ts-rattle",
+      "stars": 63,
+      "description": "An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-22",
+      "name": "weixin-runtime",
+      "full_name": "ninehills/weixin-runtime",
+      "owner": "ninehills",
+      "url": "https://github.com/ninehills/weixin-runtime",
+      "homepage": "",
+      "stars": 68,
+      "language": "Rust",
+      "created_at": "2026-12-21T14:59:46Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-21",
       "name": "tailwind-shadcn-kit",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-07T06:58:03Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-07",
-      "name": "Game-Anything",
-      "full_name": "HKUDS/Game-Anything",
-      "owner": "HKUDS",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "homepage": "https://agx.cool",
-      "stars": 2136,
-      "language": "JavaScript",
-      "created_at": "2026-12-06T05:12:35Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Game-Anything: Play Games. Learn Anything.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
