@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-22T13:53:42.662Z",
+  "generated_at": "2026-12-23T13:38:35.414Z",
   "today": {
-    "date": "2026-12-22",
-    "name": "weixin-runtime",
-    "full_name": "ninehills/weixin-runtime",
-    "owner": "ninehills",
-    "url": "https://github.com/ninehills/weixin-runtime",
+    "date": "2026-12-23",
+    "name": "tables",
+    "full_name": "taylorotwell/tables",
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/tables",
     "homepage": "",
-    "stars": 68,
+    "stars": 253,
     "language": "Rust",
-    "created_at": "2026-12-21T14:59:46Z",
+    "created_at": "2026-12-22T14:21:04Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container.",
+    "summary": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "Motionsites-AI/walk-in-skill",
-      "url": "https://github.com/Motionsites-AI/walk-in-skill",
-      "stars": 159,
-      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source wal…"
+      "full_name": "OnlyTerp/TerpPilot",
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "stars": 134,
+      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
     },
     {
-      "full_name": "xaronnn/anthropic-ip-blocklist",
-      "url": "https://github.com/xaronnn/anthropic-ip-blocklist",
-      "stars": 56,
-      "description": "Block ClaudeBot and Anthropic crawlers by IP or User-Agent. Guided Cloudflare WAF setup, NGINX, Apache, Caddy, HAProxy, nftables and IPv4/I…"
+      "full_name": "valvo2999/claude-jailbreak",
+      "url": "https://github.com/valvo2999/claude-jailbreak",
+      "stars": 129,
+      "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and saf…"
     },
     {
-      "full_name": "RitOnchain/open-fable-alternatives",
-      "url": "https://github.com/RitOnchain/open-fable-alternatives",
-      "stars": 84,
-      "description": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, codi…"
+      "full_name": "maxdeg0/opus-5.6",
+      "url": "https://github.com/maxdeg0/opus-5.6",
+      "stars": 86,
+      "description": "Turn Claude Opus 5.6 into a 24/7 autonomous trader that learns: multi-agent strategy discovery loop, luck-bar promotion gates, Rust engine…"
     },
     {
-      "full_name": "pingdotgg/ts-rattle",
-      "url": "https://github.com/pingdotgg/ts-rattle",
-      "stars": 63,
-      "description": "An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle"
+      "full_name": "thallisribeiro/garimpo-de-ofertas",
+      "url": "https://github.com/thallisribeiro/garimpo-de-ofertas",
+      "stars": 78,
+      "description": "Acha o que já está vendendo na Biblioteca de Anúncios da Meta, dá nota pelo que você procura e monta a sua página e os seus anúncios. Roda…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-23",
+      "name": "tables",
+      "full_name": "taylorotwell/tables",
+      "owner": "taylorotwell",
+      "url": "https://github.com/taylorotwell/tables",
+      "homepage": "",
+      "stars": 253,
+      "language": "Rust",
+      "created_at": "2026-12-22T14:21:04Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-22",
       "name": "weixin-runtime",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-08T20:33:54Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-08",
-      "name": "zword",
-      "full_name": "sai2fast/zword",
-      "owner": "sai2fast",
-      "url": "https://github.com/sai2fast/zword",
-      "homepage": "https://x.com/weezerOSINT",
-      "stars": 1090,
-      "language": "Rust",
-      "created_at": "2026-12-07T06:58:03Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
