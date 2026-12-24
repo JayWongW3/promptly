@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-23T13:38:35.414Z",
+  "generated_at": "2026-12-24T13:44:10.809Z",
   "today": {
-    "date": "2026-12-23",
-    "name": "tables",
-    "full_name": "taylorotwell/tables",
-    "owner": "taylorotwell",
-    "url": "https://github.com/taylorotwell/tables",
-    "homepage": "",
-    "stars": 253,
-    "language": "Rust",
-    "created_at": "2026-12-22T14:21:04Z",
+    "date": "2026-12-24",
+    "name": "homelab-os",
+    "full_name": "imetn/homelab-os",
+    "owner": "imetn",
+    "url": "https://github.com/imetn/homelab-os",
+    "homepage": "https://homelab-os.yizhe.me",
+    "stars": 409,
+    "language": "Go",
+    "created_at": "2026-12-23T07:48:23Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+    "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "OnlyTerp/TerpPilot",
-      "url": "https://github.com/OnlyTerp/TerpPilot",
-      "stars": 134,
-      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+      "full_name": "ABurakk/paywall-expert",
+      "url": "https://github.com/ABurakk/paywall-expert",
+      "stars": 436,
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
     },
     {
-      "full_name": "valvo2999/claude-jailbreak",
-      "url": "https://github.com/valvo2999/claude-jailbreak",
-      "stars": 129,
-      "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and saf…"
+      "full_name": "zernio-dev/madison",
+      "url": "https://github.com/zernio-dev/madison",
+      "stars": 146,
+      "description": "Madison is an open source AI agent for your Google and Meta ads"
     },
     {
-      "full_name": "maxdeg0/opus-5.6",
-      "url": "https://github.com/maxdeg0/opus-5.6",
-      "stars": 86,
-      "description": "Turn Claude Opus 5.6 into a 24/7 autonomous trader that learns: multi-agent strategy discovery loop, luck-bar promotion gates, Rust engine…"
+      "full_name": "atharvamhaske/viral-hook-launch",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "stars": 141,
+      "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Rem…"
     },
     {
-      "full_name": "thallisribeiro/garimpo-de-ofertas",
-      "url": "https://github.com/thallisribeiro/garimpo-de-ofertas",
-      "stars": 78,
-      "description": "Acha o que já está vendendo na Biblioteca de Anúncios da Meta, dá nota pelo que você procura e monta a sua página e os seus anúncios. Roda…"
+      "full_name": "vestigonhq/vestigonhq",
+      "url": "https://github.com/vestigonhq/vestigonhq",
+      "stars": 151,
+      "description": "Find the wallet keys your MCP clients left behind, and check server updates before they run."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-24",
+      "name": "homelab-os",
+      "full_name": "imetn/homelab-os",
+      "owner": "imetn",
+      "url": "https://github.com/imetn/homelab-os",
+      "homepage": "https://homelab-os.yizhe.me",
+      "stars": 409,
+      "language": "Go",
+      "created_at": "2026-12-23T07:48:23Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-23",
       "name": "tables",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-09T22:03:13Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-09",
-      "name": "nano-banana-3-api",
-      "full_name": "bunnymarcus/nano-banana-3-api",
-      "owner": "bunnymarcus",
-      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
-      "homepage": "",
-      "stars": 800,
-      "language": "Python",
-      "created_at": "2026-12-08T20:33:54Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
