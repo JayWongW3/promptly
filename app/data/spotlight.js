@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-24T13:44:10.809Z",
+  "generated_at": "2026-12-25T13:37:21.661Z",
   "today": {
-    "date": "2026-12-24",
-    "name": "homelab-os",
-    "full_name": "imetn/homelab-os",
-    "owner": "imetn",
-    "url": "https://github.com/imetn/homelab-os",
-    "homepage": "https://homelab-os.yizhe.me",
-    "stars": 409,
+    "date": "2026-12-25",
+    "name": "alma",
+    "full_name": "yetone/alma",
+    "owner": "yetone",
+    "url": "https://github.com/yetone/alma",
+    "homepage": "https://alma.now",
+    "stars": 3746,
     "language": "Go",
-    "created_at": "2026-12-23T07:48:23Z",
+    "created_at": "2026-12-24T12:09:19Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways.",
+    "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "ABurakk/paywall-expert",
-      "url": "https://github.com/ABurakk/paywall-expert",
-      "stars": 436,
+      "full_name": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1174,
       "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
     },
     {
-      "full_name": "zernio-dev/madison",
-      "url": "https://github.com/zernio-dev/madison",
-      "stars": 146,
-      "description": "Madison is an open source AI agent for your Google and Meta ads"
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "stars": 650,
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
-      "full_name": "atharvamhaske/viral-hook-launch",
-      "url": "https://github.com/atharvamhaske/viral-hook-launch",
-      "stars": 141,
-      "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Rem…"
+      "full_name": "aimrdy/dotta-experiments",
+      "url": "https://github.com/aimrdy/dotta-experiments",
+      "stars": 269,
+      "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35.…"
     },
     {
-      "full_name": "vestigonhq/vestigonhq",
-      "url": "https://github.com/vestigonhq/vestigonhq",
-      "stars": 151,
-      "description": "Find the wallet keys your MCP clients left behind, and check server updates before they run."
+      "full_name": "uhysejitareco/claude-opus-5-5-api",
+      "url": "https://github.com/uhysejitareco/claude-opus-5-5-api",
+      "stars": 53,
+      "description": "Claude Opus 5.5 API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-25",
+      "name": "alma",
+      "full_name": "yetone/alma",
+      "owner": "yetone",
+      "url": "https://github.com/yetone/alma",
+      "homepage": "https://alma.now",
+      "stars": 3746,
+      "language": "Go",
+      "created_at": "2026-12-24T12:09:19Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-24",
       "name": "homelab-os",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-10T16:25:28Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-10",
-      "name": "quant-trading-math",
-      "full_name": "51bodila/quant-trading-math",
-      "owner": "51bodila",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "homepage": "https://quant-trading-math.fullist.dev",
-      "stars": 3001,
-      "language": "Python",
-      "created_at": "2026-12-09T22:03:13Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
