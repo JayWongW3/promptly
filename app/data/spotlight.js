@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-25T13:37:21.661Z",
+  "generated_at": "2026-12-26T12:54:23.219Z",
   "today": {
-    "date": "2026-12-25",
-    "name": "alma",
-    "full_name": "yetone/alma",
-    "owner": "yetone",
-    "url": "https://github.com/yetone/alma",
-    "homepage": "https://alma.now",
-    "stars": 3746,
-    "language": "Go",
-    "created_at": "2026-12-24T12:09:19Z",
+    "date": "2026-12-26",
+    "name": "blood-browser",
+    "full_name": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "homepage": "https://bloodbrowser.context.dev",
+    "stars": 1203,
+    "language": "JavaScript",
+    "created_at": "2026-12-25T22:36:33Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
+    "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "adaptyteam/paywall-expert",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "stars": 1174,
-      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+      "full_name": "madewithcue/cuedesign",
+      "url": "https://github.com/madewithcue/cuedesign",
+      "stars": 201,
+      "description": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue"
     },
     {
-      "full_name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "stars": 650,
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+      "full_name": "Motionsites-AI/cinematic-scroll",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "stars": 195,
+      "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cur…"
     },
     {
-      "full_name": "aimrdy/dotta-experiments",
-      "url": "https://github.com/aimrdy/dotta-experiments",
-      "stars": 269,
-      "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35.…"
+      "full_name": "gokayfem/conceptual-smooth-rigging",
+      "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+      "stars": 121,
+      "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene."
     },
     {
-      "full_name": "uhysejitareco/claude-opus-5-5-api",
-      "url": "https://github.com/uhysejitareco/claude-opus-5-5-api",
-      "stars": 53,
-      "description": "Claude Opus 5.5 API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples."
+      "full_name": "moysesinsan23/clickup-full-bajaren",
+      "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+      "stars": 132,
+      "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server."
     }
   ],
   "history": [
+    {
+      "date": "2026-12-26",
+      "name": "blood-browser",
+      "full_name": "context-dot-dev/blood-browser",
+      "owner": "context-dot-dev",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "homepage": "https://bloodbrowser.context.dev",
+      "stars": 1203,
+      "language": "JavaScript",
+      "created_at": "2026-12-25T22:36:33Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-25",
       "name": "alma",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-11T04:21:45Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-11",
-      "name": "all-uncensored-ai",
-      "full_name": "51bodila/all-uncensored-ai",
-      "owner": "51bodila",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "homepage": "https://0xcodila.com/uncensored-ai/",
-      "stars": 4899,
-      "language": "Python",
-      "created_at": "2026-12-10T16:25:28Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
