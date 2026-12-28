@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-27T13:04:51.656Z",
+  "generated_at": "2026-12-28T16:27:34.193Z",
   "today": {
-    "date": "2026-12-27",
-    "name": "anime-pilot",
-    "full_name": "andrewtdiz/anime-pilot",
-    "owner": "andrewtdiz",
-    "url": "https://github.com/andrewtdiz/anime-pilot",
-    "homepage": "",
-    "stars": 481,
+    "date": "2026-12-28",
+    "name": "nobody",
+    "full_name": "EddizEge/nobody",
+    "owner": "EddizEge",
+    "url": "https://github.com/EddizEge/nobody",
+    "homepage": "https://lab.edizegemercan.com/posts/nobody/",
+    "stars": 512,
     "language": "TypeScript",
-    "created_at": "2026-12-26T03:51:49Z",
+    "created_at": "2026-12-27T20:51:38Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "An anime character built from code in Clay Engine.",
+    "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "uhysejitareco/claude-sonnet-5-5-api",
-      "url": "https://github.com/uhysejitareco/claude-sonnet-5-5-api",
-      "stars": 53,
-      "description": "Claude Sonnet 5.5 API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL example…"
+      "full_name": "farrashaykar/not-just-x",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "stars": 631,
+      "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and vo…"
     },
     {
-      "full_name": "uhysejitareco/claude-sonnet-5-5-thinking-api",
-      "url": "https://github.com/uhysejitareco/claude-sonnet-5-5-thinking-api",
-      "stars": 53,
-      "description": "Claude Sonnet 5.5 Thinking API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cUR…"
+      "full_name": "iprotsiuk/garage",
+      "url": "https://github.com/iprotsiuk/garage",
+      "stars": 69,
+      "description": "3D car repair guides, built and run by AI agents. Scan your car with a phone and your agent adds it. First car: Mazda MX-5 Miata (2005 Mazd…"
     },
     {
-      "full_name": "uhysejitareco/claude-opus-5-6-api",
-      "url": "https://github.com/uhysejitareco/claude-opus-5-6-api",
-      "stars": 52,
-      "description": "Claude Opus 5.6 API on NanoGPT. Model ID, token pricing, context limits, and copy-ready Python, Node.js, TypeScript, Go, and cURL examples."
+      "full_name": "f/face-3d-skill",
+      "url": "https://github.com/f/face-3d-skill",
+      "stars": 61,
+      "description": "Claude Code skill: turn a few phone videos of your face into a realistic 3D head that moves, in the browser and in Blender"
     },
     {
-      "full_name": "ReedG20/chop",
-      "url": "https://github.com/ReedG20/chop",
-      "stars": 114,
-      "description": "A free, open source video editor for Mac. Make videos with your Claude or Codex subscription."
+      "full_name": "HFZL4444/agy-bili",
+      "url": "https://github.com/HFZL4444/agy-bili",
+      "stars": 55,
+      "description": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent QR login with auto-r…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-28",
+      "name": "nobody",
+      "full_name": "EddizEge/nobody",
+      "owner": "EddizEge",
+      "url": "https://github.com/EddizEge/nobody",
+      "homepage": "https://lab.edizegemercan.com/posts/nobody/",
+      "stars": 512,
+      "language": "TypeScript",
+      "created_at": "2026-12-27T20:51:38Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-27",
       "name": "anime-pilot",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-14T11:53:41Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised ide…",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-13",
-      "name": "geminidock",
-      "full_name": "hejingzhouai/geminidock",
-      "owner": "hejingzhouai",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "homepage": "",
-      "stars": 679,
-      "language": "Python",
-      "created_at": "2026-12-12T03:51:51Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
