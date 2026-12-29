@@ -1,18 +1,18 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-28T16:27:34.193Z",
+  "generated_at": "2026-12-29T14:55:50.823Z",
   "today": {
-    "date": "2026-12-28",
-    "name": "nobody",
-    "full_name": "EddizEge/nobody",
-    "owner": "EddizEge",
-    "url": "https://github.com/EddizEge/nobody",
-    "homepage": "https://lab.edizegemercan.com/posts/nobody/",
-    "stars": 512,
+    "date": "2026-12-29",
+    "name": "gflow4ai",
+    "full_name": "andrew-babo/gflow4ai",
+    "owner": "andrew-babo",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "homepage": "https://gflow4ai.andrewbabo.com",
+    "stars": 1728,
     "language": "TypeScript",
-    "created_at": "2026-12-27T20:51:38Z",
+    "created_at": "2026-12-29T09:47:29Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+    "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
@@ -21,29 +21,45 @@ window.DAILY_SPOTLIGHT = {
     {
       "full_name": "farrashaykar/not-just-x",
       "url": "https://github.com/farrashaykar/not-just-x",
-      "stars": 631,
+      "stars": 642,
       "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and vo…"
     },
     {
-      "full_name": "iprotsiuk/garage",
-      "url": "https://github.com/iprotsiuk/garage",
-      "stars": 69,
-      "description": "3D car repair guides, built and run by AI agents. Scan your car with a phone and your agent adds it. First car: Mazda MX-5 Miata (2005 Mazd…"
+      "full_name": "nocmtriosmith-h1/hoat-hinh-2.5d-blender",
+      "url": "https://github.com/nocmtriosmith-h1/hoat-hinh-2.5d-blender",
+      "stars": 202,
+      "description": "Khung làm phim hoạt hình 2.5D: nhân vật phẳng trong bối cảnh 3D, dựng bằng Blender và Python"
     },
     {
-      "full_name": "f/face-3d-skill",
-      "url": "https://github.com/f/face-3d-skill",
-      "stars": 61,
-      "description": "Claude Code skill: turn a few phone videos of your face into a realistic 3D head that moves, in the browser and in Blender"
+      "full_name": "LayoutXML/Umber-Finch-check",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "stars": 335,
+      "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed"
     },
     {
-      "full_name": "HFZL4444/agy-bili",
-      "url": "https://github.com/HFZL4444/agy-bili",
-      "stars": 55,
-      "description": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent QR login with auto-r…"
+      "full_name": "HHAKOBIAN/claudus",
+      "url": "https://github.com/HHAKOBIAN/claudus",
+      "stars": 269,
+      "description": "See what Claude Code does and work faster with it: an open-source code editor for Mac, Windows and Linux"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-29",
+      "name": "gflow4ai",
+      "full_name": "andrew-babo/gflow4ai",
+      "owner": "andrew-babo",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "homepage": "https://gflow4ai.andrewbabo.com",
+      "stars": 1728,
+      "language": "TypeScript",
+      "created_at": "2026-12-29T09:47:29Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-28",
       "name": "nobody",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-15T00:03:35Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-15",
-      "name": "well-architected",
-      "full_name": "DrHazemAli/well-architected",
-      "owner": "DrHazemAli",
-      "url": "https://github.com/DrHazemAli/well-architected",
-      "homepage": "",
-      "stars": 98,
-      "language": "Python",
-      "created_at": "2026-12-14T11:53:41Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised ide…",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
