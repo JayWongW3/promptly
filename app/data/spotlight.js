@@ -1,14 +1,14 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-29T14:55:50.823Z",
+  "generated_at": "2026-12-30T14:11:29.769Z",
   "today": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "name": "gflow4ai",
     "full_name": "andrew-babo/gflow4ai",
     "owner": "andrew-babo",
     "url": "https://github.com/andrew-babo/gflow4ai",
     "homepage": "https://gflow4ai.andrewbabo.com",
-    "stars": 1728,
+    "stars": 2134,
     "language": "TypeScript",
     "created_at": "2026-12-29T09:47:29Z",
     "headline": "Someone made a project with Claude today!",
@@ -19,31 +19,47 @@ window.DAILY_SPOTLIGHT = {
   },
   "others": [
     {
-      "full_name": "farrashaykar/not-just-x",
-      "url": "https://github.com/farrashaykar/not-just-x",
-      "stars": 642,
-      "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and vo…"
+      "full_name": "s-kris/transfuse",
+      "url": "https://github.com/s-kris/transfuse",
+      "stars": 458,
+      "description": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood."
     },
     {
-      "full_name": "nocmtriosmith-h1/hoat-hinh-2.5d-blender",
-      "url": "https://github.com/nocmtriosmith-h1/hoat-hinh-2.5d-blender",
-      "stars": 202,
-      "description": "Khung làm phim hoạt hình 2.5D: nhân vật phẳng trong bối cảnh 3D, dựng bằng Blender và Python"
+      "full_name": "frankchu91/elemental-agent-skills",
+      "url": "https://github.com/frankchu91/elemental-agent-skills",
+      "stars": 203,
+      "description": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / C…"
     },
     {
-      "full_name": "LayoutXML/Umber-Finch-check",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "stars": 335,
-      "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed"
+      "full_name": "elsyegvirre/TokenPulse",
+      "url": "https://github.com/elsyegvirre/TokenPulse",
+      "stars": 277,
+      "description": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet."
     },
     {
-      "full_name": "HHAKOBIAN/claudus",
-      "url": "https://github.com/HHAKOBIAN/claudus",
-      "stars": 269,
-      "description": "See what Claude Code does and work faster with it: an open-source code editor for Mac, Windows and Linux"
+      "full_name": "luisMDev/game-mechanics-skill",
+      "url": "https://github.com/luisMDev/game-mechanics-skill",
+      "stars": 195,
+      "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-30",
+      "name": "gflow4ai",
+      "full_name": "andrew-babo/gflow4ai",
+      "owner": "andrew-babo",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "homepage": "https://gflow4ai.andrewbabo.com",
+      "stars": 2134,
+      "language": "TypeScript",
+      "created_at": "2026-12-29T09:47:29Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-29",
       "name": "gflow4ai",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-16T01:37:29Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Caramel-2, a voice model that runs on your MacBook.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-16",
-      "name": "freefall",
-      "full_name": "walidboulanouar/freefall",
-      "owner": "walidboulanouar",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "homepage": "freefall.run",
-      "stars": 16134,
-      "language": "Python",
-      "created_at": "2026-12-15T00:03:35Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
