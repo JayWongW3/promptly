@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-30T14:11:29.769Z",
+  "generated_at": "2026-12-31T14:24:13.263Z",
   "today": {
-    "date": "2026-12-30",
-    "name": "gflow4ai",
-    "full_name": "andrew-babo/gflow4ai",
-    "owner": "andrew-babo",
-    "url": "https://github.com/andrew-babo/gflow4ai",
-    "homepage": "https://gflow4ai.andrewbabo.com",
-    "stars": 2134,
-    "language": "TypeScript",
-    "created_at": "2026-12-29T09:47:29Z",
+    "date": "2026-12-31",
+    "name": "wet-pixels",
+    "full_name": "DeadInternetStudios/wet-pixels",
+    "owner": "DeadInternetStudios",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "homepage": "",
+    "stars": 3424,
+    "language": "Python",
+    "created_at": "2026-12-30T17:21:59Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "s-kris/transfuse",
-      "url": "https://github.com/s-kris/transfuse",
-      "stars": 458,
-      "description": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood."
-    },
-    {
-      "full_name": "frankchu91/elemental-agent-skills",
-      "url": "https://github.com/frankchu91/elemental-agent-skills",
-      "stars": 203,
-      "description": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / C…"
-    },
-    {
-      "full_name": "elsyegvirre/TokenPulse",
-      "url": "https://github.com/elsyegvirre/TokenPulse",
-      "stars": 277,
-      "description": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet."
+      "full_name": "xraymemory/shrooms.md",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "stars": 920,
+      "description": "LOG IN, TURN ON, FREAK OUT"
     },
     {
       "full_name": "luisMDev/game-mechanics-skill",
       "url": "https://github.com/luisMDev/game-mechanics-skill",
-      "stars": 195,
+      "stars": 576,
       "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa"
+    },
+    {
+      "full_name": "gabrielbuzziv/social-farm",
+      "url": "https://github.com/gabrielbuzziv/social-farm",
+      "stars": 272,
+      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real."
+    },
+    {
+      "full_name": "KinGao294/voicedive",
+      "url": "https://github.com/KinGao294/voicedive",
+      "stars": 154,
+      "description": "开源版 Skydive：动口不动手操控 Mac。不用 ChatGPT 会员，接上 OpenRouter 就能用，连着使唤一小时约一块五；会开口回话，教过的词记得住。The open take on OpenAI's Skydive: run your Mac by voice,…"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31",
+      "name": "wet-pixels",
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "owner": "DeadInternetStudios",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "homepage": "",
+      "stars": 3424,
+      "language": "Python",
+      "created_at": "2026-12-30T17:21:59Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-30",
       "name": "gflow4ai",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-17T06:18:27Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-17",
-      "name": "caramel-2",
-      "full_name": "naklecha/caramel-2",
-      "owner": "naklecha",
-      "url": "https://github.com/naklecha/caramel-2",
-      "homepage": "",
-      "stars": 571,
-      "language": "Python",
-      "created_at": "2026-12-16T01:37:29Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Caramel-2, a voice model that runs on your MacBook.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
