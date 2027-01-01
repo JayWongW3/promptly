@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2026-12-31T14:24:13.263Z",
+  "generated_at": "2027-01-01T14:53:06.174Z",
   "today": {
-    "date": "2026-12-31",
-    "name": "wet-pixels",
-    "full_name": "DeadInternetStudios/wet-pixels",
-    "owner": "DeadInternetStudios",
-    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "date": "2027-01-01",
+    "name": "unslop-dashboard",
+    "full_name": "yasirnoori/unslop-dashboard",
+    "owner": "yasirnoori",
+    "url": "https://github.com/yasirnoori/unslop-dashboard",
     "homepage": "",
-    "stars": 3424,
-    "language": "Python",
-    "created_at": "2026-12-30T17:21:59Z",
+    "stars": 727,
+    "language": "CSS",
+    "created_at": "2026-12-31T07:01:02Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "summary": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "xraymemory/shrooms.md",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "stars": 920,
-      "description": "LOG IN, TURN ON, FREAK OUT"
-    },
-    {
-      "full_name": "luisMDev/game-mechanics-skill",
-      "url": "https://github.com/luisMDev/game-mechanics-skill",
-      "stars": 576,
-      "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa"
-    },
-    {
-      "full_name": "gabrielbuzziv/social-farm",
-      "url": "https://github.com/gabrielbuzziv/social-farm",
-      "stars": 272,
-      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real."
-    },
-    {
       "full_name": "KinGao294/voicedive",
       "url": "https://github.com/KinGao294/voicedive",
-      "stars": 154,
-      "description": "开源版 Skydive：动口不动手操控 Mac。不用 ChatGPT 会员，接上 OpenRouter 就能用，连着使唤一小时约一块五；会开口回话，教过的词记得住。The open take on OpenAI's Skydive: run your Mac by voice,…"
+      "stars": 411,
+      "description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-…"
+    },
+    {
+      "full_name": "hyp3rclaw/crayon-humans",
+      "url": "https://github.com/hyp3rclaw/crayon-humans",
+      "stars": 97,
+      "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by A…"
+    },
+    {
+      "full_name": "chenhonggang-dev/astra-playbook",
+      "url": "https://github.com/chenhonggang-dev/astra-playbook",
+      "stars": 97,
+      "description": "Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less…"
+    },
+    {
+      "full_name": "lvhoang90/hoat-hinh-2d-viet",
+      "url": "https://github.com/lvhoang90/hoat-hinh-2d-viet",
+      "stars": 40,
+      "description": "Bộ dựng clip dọc hoạt hình 2D đậm chất Việt bằng mã: bối cảnh, nhân vật, giọng đọc, phụ đề. Dùng như skill cho Claude. Miễn phí, giấy phép…"
     }
   ],
   "history": [
+    {
+      "date": "2027-01-01",
+      "name": "unslop-dashboard",
+      "full_name": "yasirnoori/unslop-dashboard",
+      "owner": "yasirnoori",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "homepage": "",
+      "stars": 727,
+      "language": "CSS",
+      "created_at": "2026-12-31T07:01:02Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2026-12-31",
       "name": "wet-pixels",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-18T02:31:02Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "Star Citizen StreamDeck Plugin.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-18",
-      "name": "jr-agent",
-      "full_name": "Jingran96/jr-agent",
-      "owner": "Jingran96",
-      "url": "https://github.com/Jingran96/jr-agent",
-      "homepage": "https://jragent.app",
-      "stars": 94,
-      "language": "JavaScript",
-      "created_at": "2026-12-17T06:18:27Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
