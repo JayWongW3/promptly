@@ -1,49 +1,65 @@
 // Generated daily by scripts/daily-spotlight. Do not edit by hand.
 window.DAILY_SPOTLIGHT = {
-  "generated_at": "2027-01-01T14:53:06.174Z",
+  "generated_at": "2027-01-02T13:33:54.713Z",
   "today": {
-    "date": "2027-01-01",
-    "name": "unslop-dashboard",
-    "full_name": "yasirnoori/unslop-dashboard",
-    "owner": "yasirnoori",
-    "url": "https://github.com/yasirnoori/unslop-dashboard",
-    "homepage": "",
-    "stars": 727,
-    "language": "CSS",
-    "created_at": "2026-12-31T07:01:02Z",
+    "date": "2027-01-02",
+    "name": "crayon-humans",
+    "full_name": "hyp3rclaw/crayon-humans",
+    "owner": "hyp3rclaw",
+    "url": "https://github.com/hyp3rclaw/crayon-humans",
+    "homepage": "https://app.usecrayon.ai/",
+    "stars": 357,
+    "language": "JavaScript",
+    "created_at": "2027-01-01T03:15:14Z",
     "headline": "Someone made a project with Claude today!",
-    "summary": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+    "summary": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
     "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
     "course": "developer",
     "ai_written": false
   },
   "others": [
     {
-      "full_name": "KinGao294/voicedive",
-      "url": "https://github.com/KinGao294/voicedive",
-      "stars": 411,
-      "description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-…"
+      "full_name": "wenfengwang/paddock",
+      "url": "https://github.com/wenfengwang/paddock",
+      "stars": 249,
+      "description": "#1 open-source platform for building self-improving, always-on agents at scale."
     },
     {
-      "full_name": "hyp3rclaw/crayon-humans",
-      "url": "https://github.com/hyp3rclaw/crayon-humans",
-      "stars": 97,
-      "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by A…"
+      "full_name": "Pominis/pominis",
+      "url": "https://github.com/Pominis/pominis",
+      "stars": 192,
+      "description": "The open source AI studio for interactive series: write one sentence, make a series people can play, and let viewers decide what happens ne…"
     },
     {
-      "full_name": "chenhonggang-dev/astra-playbook",
-      "url": "https://github.com/chenhonggang-dev/astra-playbook",
-      "stars": 97,
-      "description": "Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less…"
+      "full_name": "flowith-ai/gongkao-3d",
+      "url": "https://github.com/flowith-ai/gongkao-3d",
+      "stars": 151,
+      "description": "An exam paper whose questions stand up from the page. Fold, cut and fit the solids yourself: spatial reasoning practice for China's civil s…"
     },
     {
-      "full_name": "lvhoang90/hoat-hinh-2d-viet",
-      "url": "https://github.com/lvhoang90/hoat-hinh-2d-viet",
-      "stars": 40,
-      "description": "Bộ dựng clip dọc hoạt hình 2D đậm chất Việt bằng mã: bối cảnh, nhân vật, giọng đọc, phụ đề. Dùng như skill cho Claude. Miễn phí, giấy phép…"
+      "full_name": "FlashML-org/FreeDirector",
+      "url": "https://github.com/FlashML-org/FreeDirector",
+      "stars": 119,
+      "description": "Precise and efficient video editing with latent-pixel control systems"
     }
   ],
   "history": [
+    {
+      "date": "2027-01-02",
+      "name": "crayon-humans",
+      "full_name": "hyp3rclaw/crayon-humans",
+      "owner": "hyp3rclaw",
+      "url": "https://github.com/hyp3rclaw/crayon-humans",
+      "homepage": "https://app.usecrayon.ai/",
+      "stars": 357,
+      "language": "JavaScript",
+      "created_at": "2027-01-01T03:15:14Z",
+      "headline": "Someone made a project with Claude today!",
+      "summary": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
+      "course": "developer",
+      "ai_written": false
+    },
     {
       "date": "2027-01-01",
       "name": "unslop-dashboard",
@@ -248,22 +264,6 @@ window.DAILY_SPOTLIGHT = {
       "created_at": "2026-12-19T18:44:19Z",
       "headline": "Someone made a project with Claude today!",
       "summary": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots.",
-      "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
-      "course": "developer",
-      "ai_written": false
-    },
-    {
-      "date": "2026-12-19",
-      "name": "sc-stardeck-plugin",
-      "full_name": "cig-oss/sc-stardeck-plugin",
-      "owner": "cig-oss",
-      "url": "https://github.com/cig-oss/sc-stardeck-plugin",
-      "homepage": "",
-      "stars": 128,
-      "language": "Rust",
-      "created_at": "2026-12-18T02:31:02Z",
-      "headline": "Someone made a project with Claude today!",
-      "summary": "Star Citizen StreamDeck Plugin.",
       "takeaway": "Projects like this start with a clear description of what you want, which is exactly what this app teaches.",
       "course": "developer",
       "ai_written": false
